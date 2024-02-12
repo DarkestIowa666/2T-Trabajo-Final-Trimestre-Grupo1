@@ -1,0 +1,62 @@
+body{
+    margin: 0px;
+}
+
+:root{
+    color: var;
+}
+/*
+###003331
+#125553
+#30807D
+#5DAAA7
+#95D1CF
+#EBFFFE
+*/
+.item1 { 
+    grid-area: header; 
+    background-color: #30807D;
+}
+    
+.item2 { 
+    grid-area: menu;  
+    background-color: #125553
+    ;
+
+}
+
+
+.item3 { 
+    grid-area: main; 
+    background-color: white;
+    
+}
+
+.item5 { 
+    grid-area: footer;
+    background-color: #003331;
+}
+      
+
+      .grid-container {
+        display: grid;
+        width: 100%;
+        height: 100vh; 
+        grid-template-rows: 20% auto 20%;
+        grid-template-columns: 8.34% 8.33% 8.33% 8.33% 8.33% 8.34% 8.34% 8.33% 8.33% 8.33% 8.33% 8.34%;
+        grid-template-areas:
+          'header header header header header header header header header header header header'
+          'menu    menu   main   main   main   main   main   main   main   main   main   main'
+          'footer   footer footer footer footer footer footer footer footer footer footer footer';
+        
+        /*gap: 0.5vw; separacion entre los elementos*/
+        background-color: #133a5a;
+        /*jugango con las alturas de las fila se tiene bastante control de la visualización)*/
+         /*grid-template-rows: 20vh 50vh auto; */
+      }
+      
+      .grid-container > div {
+        text-align: center;
+        padding: 20px 0;
+        font-size: 2em;
+      }
