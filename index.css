@@ -17,6 +17,22 @@ body{
 .item1 { 
     grid-area: header; 
     background-color: #30807D;
+    font-family:fantasy;
+    margin-top: 0px;
+    display: flex;
+    align-items: center;
+    
+}
+
+.item1>p{
+    font-size:8vh;
+    color: white;
+    margin-block-start: 0px;
+    margin-block-end: 0px;
+    margin: auto;
+    border: solid white 0.5vh;
+    border-radius: 20%;
+    padding: 2vh;
 }
     
 .item2 { 
@@ -30,6 +46,7 @@ body{
     position: sticky;
     top: 25px;
     text-align: center;
+    padding-bottom: 25px;
 }
 
 .fijo >a{
@@ -52,10 +69,10 @@ body{
     padding: 10px;
     margin: auto;
     margin-top: 25px;
+    
     font-size: 1.7em;
     font-weight: bolder;
 }
-
 
 
 .item3 { 
@@ -73,9 +90,22 @@ body{
     text-align: left;
 }
 
+.item3 >ul>li{
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+.item3 > img{
+    width: 40vw;
+    display: block;
+    margin:auto;
+}
+
+
+
 .item5 { 
     grid-area: footer;
-    background-color: #003331;
+    background-color: #30807D;
 }
 
 h1{
@@ -83,12 +113,14 @@ h1{
     padding: 20px;
     color: #125553;
     text-align: center;
-
+    padding-bottom: 0px;
 
 }
 
 h2{
     color: #5DAAA7;
+    text-align: center;
+    padding-top: 50px;
 }
 
 h3{
@@ -96,25 +128,17 @@ h3{
 }
       
 
-      .grid-container {
+.grid-container {
         display: grid;
         width: 100%;
         height: 100vh; 
-        grid-template-rows: 200px auto 20%;
+        grid-template-rows: 20vh auto 20vh;
         grid-template-columns: 8.34% 8.33% 8.33% 8.33% 8.33% 8.34% 8.34% 8.33% 8.33% 8.33% 8.33% 8.34%;
         grid-template-areas:
           'header header header header header header header header header header header header'
           'menu    menu   menu   main   main   main   main   main   main   main   main   main'
           'footer   footer footer footer footer footer footer footer footer footer footer footer';
         
-        /*gap: 0.5vw; separacion entre los elementos*/
-        background-color: #133a5a;
-        /*jugango con las alturas de las fila se tiene bastante control de la visualización)*/
-         /*grid-template-rows: 20vh 50vh auto; */
       }
       
 
-      .grid-container > div > img{
-        width: 50vw;
-        max-width: 500px;
-      }

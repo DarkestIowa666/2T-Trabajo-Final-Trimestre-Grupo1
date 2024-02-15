@@ -12,21 +12,17 @@
 
       
       <div class="grid-container">
-        <div class="item1">Header</div>
+        <div class="item1"><p>SISTEMAS INFORMÁTICOS</p></div>
 
         <div class="item2">
-          
           <div class="fijo">
-
             <a href="./index.html"><p>Menú</p></a>
-            <a href=""><p>Tema 9</p></a>
-            <a href=""><p>Tema 10</p></a>
-            <a href=""><p>Tema 11</p></a>
-            <a href=""><p>Tema 12</p></a>
-
-
+            <a href="./tema_09.html"><p>Tema 9</p></a>
+            <a href="./tema_10.html"><p>Tema 10</p></a>
+            <a href="./tema_11.1.html"><p>Tema 11-1</p></a>
+            <a href="./tema_11.2.html"><p>Tema 11-2</p></a>
+            <a href="./tema_12.html"><p>Tema 12</p></a>
           </div>
-
         </div>
 
 
@@ -48,8 +44,41 @@
                 <img src="./img_tema12/1_encapsulamiento.png">
 
             <h2>Protocol Data Unit (PDU)</h2>
+            <p>Es una unidad de datos utilizada en cada capa del modelo OSI. Cada capa del modelo OSI tiene su propia PDU específica.</p>
+                <ul>
+                  <li><b>Capa Física (Capa 1):</b>  La PDU en la Capa Física es simplemente el bit. No hay un nombre específico para esta unidad, ya que la Capa Física se ocupa de la transmisión de bits sin estructura adicional.</li>
+                  <li><b>Capa de Enlace de Datos (Capa 2):</b>  En la Capa de Enlace de Datos, la PDU se llama "trama" (frame). Una trama es un paquete de datos que incluye tanto la información de la capa de red como la información de control de la capa de enlace. Las direcciones MAC de origen y destino están presentes en la trama de Capa 2.</li>
+                  <li><b>Capa de Red (Capa 3):</b>  En la Capa de Red, la PDU se llama "paquete" (packet). Un paquete incluye datos de la capa de transporte, así como información de enrutamiento, como direcciones IP de origen y destino.</li>
+                  <li><b>Capa de Transporte (Capa 4):</b>  En la Capa de Transporte, la PDU se llama "segmento" (segment). Un segmento es una unidad de datos que incluye información de control de flujo y de secuencia. Los protocolos de la Capa 4, como TCP (Transmission Control Protocol) y UDP (User Datagram Protocol), trabajan con segmentos.</li>
+                  <li><b>Capa de Sesión (Capa 5), Capa de Presentación (Capa 6), y Capa de Aplicación (Capa 7):</b>  En estas capas superiores, la PDU se llama simplemente "datos" (data). Los datos son el contenido de la comunicación que se está transmitiendo.</li>
+                </ul>
+            <p>La PDU se refiere a la unidad de datos específica para cada capa del modelo OSI. Cada capa agrega su propia información de control y encabezados a la PDU a medida que los datos atraviesan las diversas capas del modelo OSI durante la comunicación en una red.</p>
+
             <h2>Switches o conmutadores</h2>
+                <p>Dispositivo digital lógico de interconexión de equipos que opera en la capa 2 -Enlace de datos- del modelo OSI.</p>
+                <p>Su función es interconectar dos o más host.</p>
+                <h3>Características</h3>
+                <ul>
+                  <li>Identifican Hosts, puertos y MAC.</li>
+                  <li>Crean Tablas dinámicas MAC.</li>
+                  <li>Permiten varios dispositivos al mismo puerto.</li>
+                  <li>Unidifusión, multidifusión y difusión.</li>
+                  <li>Hay unos switches que trabajan en capa 2 y capa 3.</li>
+                </ul>
+                <img src="./img_tema12/2_switch.jpg" alt="switch">
+
             <h2>Switches gestionables</h2>
+              <p>Un switch gestionable o administrable, o de Capa 3, es un dispositivo de red que opera en la Capa de Enlace de Datos (Capa 2) y la Capa de Red (Capa 3). Proporciona funciones avanzadas de gestión y configuración que permiten a los administradores de red tener un mayor control sobre el tráfico y las operaciones de red.</p>    
+              <h3>Características</h3>
+              <ul>
+                <li><b>Capacidades de Gestión:</b> Permite a los administradores de red configurar y gestionar el switch a través de una interfaz de línea de comandos (CLI) o una interfaz gráfica de usuario (GUI).</li>
+                <li><b>Funciones de Capa 3:</b> Puede realizar funciones de enrutamiento a nivel de Capa 3, lo que significa que puede tomar decisiones de reenvío basadas en direcciones IP.</li>
+                <li><b>QoS (Calidad de Servicio):</b> Permite la implementación de políticas de calidad de servicio para priorizar ciertos tipos de tráfico en la red.</li>
+                <li><b>VLAN (Redes de Área Local Virtuales):</b> Ofrece soporte para la configuración de VLAN, lo que permite dividir una red física en segmentos virtuales independientes.</li>
+                <li><b>Monitoreo y Diagnóstico:</b> Proporciona capacidades de monitoreo y diagnóstico avanzadas, como la detección de fallos y la monitorización del tráfico.</li>
+              </ul>
+              <img src="./img_tema12/3_switch_gestionable.jpg" alt="switch_gestionable">
+
             <h2>Routers, enrutadores o encaminadores</h2>
             <h2>Hubs. Repetidores</h2>
             <h2>Bridges. Puentes</h2>
