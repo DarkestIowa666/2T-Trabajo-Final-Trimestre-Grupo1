@@ -1,29 +1,76 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./index.css">
-    <title>DNS y DHCP</title>
-    
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./index.css">
+  <title>Tema 12</title>
 </head>
-      <body>
-
-      
-      <div class="grid-container">
-        <div class="item1">SERVIDORES DNS y DHCP</div>
-        <div class="item2">Menu</div>
-        <div class="item3">
-            
-            <h1>Titulo</h1>
-            <h2>Subtitulo</h2>
-            <p>textillo</p>
-
-
-        </div>  
-        <div class="item5">Footer</div>
+  <body>
+  <div class="grid-container">
+    <div class="item1">Header</div>
+    <div class="item2">
+      <div class="fijo">
+        <a href="./index.html"><p>Menú</p></a>
+        <a href=""><p>Tema 9</p></a>
+        <a href=""><p>Tema 10</p></a>
+        <a href=""><p>Tema 11</p></a>
+        <a href=""><p>Tema 12</p></a>
       </div>
-      
-      </body>
+    </div>
+    <div class="item3">
+      <h1>Tema 11.2: Servidores DNS y DHCP</h1>
+      <h2>DHCP (Dynamic Host Configuration Protocol)</h2>
+      <p>El protocolo de configuración dinámica de host (en inglés: Dynamic Host Configuration Protocol, también conocido por sus siglas de DHCP), desarrollado a partir de 1985 como extensión de BOOTP, es un protocolo de red de tipo cliente/servidor mediante el cual un servidor DHCP asigna dinámicamente una dirección IP y otros parámetros de configuración de red a cada dispositivo en una red para que puedan comunicarse con otras redes IP. Este servidor posee una lista de direcciones IP dinámicas y las va asignando a los clientes conforme estas van quedando libres, sabiendo en todo momento quién ha estado en posesión de esa IP, cuánto tiempo la ha tenido y a quién se la ha asignado después. Así los clientes de una red IP pueden conseguir sus parámetros de configuración automáticamente.</p>
+      <h3>Asignación de direcciones IP</h3>
+      <p>Cada dirección IP debe configurarse manualmente en cada dispositivo y, si el dispositivo se mueve a otra subred, se debe configurar otra dirección IP diferente. El DHCP le permite al administrador supervisar y distribuir de forma centralizada las direcciones IP necesarias y, automáticamente, asignar y enviar una nueva IP si fuera el caso en que el dispositivo es conectado en un lugar diferente de la red.</p>
+      <p>El protocolo DHCP incluye tres métodos de asignación de direcciones IP:</p>    
+      <ul>
+        <li><b>Asignación manual o estática</b></li>
+        <p>Asigna una dirección IP a una máquina determinada. Se suele utilizar cuando se quiere controlar la asignación de dirección IP a cada cliente, y evitar, también, que se conecten clientes no identificados.</p>
+        <li><b>Asignación automática</b></li>
+        <p>Asigna una dirección IP a una máquina cliente la primera vez que hace la solicitud al servidor DHCP y hasta que el cliente la libera. Se suele utilizar cuando el número de clientes no varía demasiado.</p>
+        <li><b>Asignación dinámica</b></li>
+        <p>El único método que permite la reutilización dinámica de las direcciones IP. El administrador de la red determina un rango de direcciones IP y cada dispositivo conectado a la red está configurado para solicitar su dirección IP al servidor cuando la tarjeta de interfaz de red se inicializa. El procedimiento usa un concepto muy simple en un intervalo de tiempo controlable. Esto facilita la instalación de nuevas máquinas clientes.</p>
+      </ul>
+      <img src="./img_tema11-2/Sesión_DHCP.png">
+      <h2>DNS (Domain Name  System)</h2>
+      <p>El sistema de nombres de dominio (Domain Name System o DNS, por sus siglas en inglés) es un sistema de nomenclatura jerárquico descentralizado para dispositivos conectados a redes IP como Internet o una red privada. Este sistema asocia información variada con nombres de dominio asignados a cada uno de los participantes. Su función más importante es la resolución de nombres, «traducir» nombres inteligibles para las personas en identificadores binarios asociados con los equipos conectados a la red, esto con el propósito de poder localizar y direccionar estos equipos mundialmente.</p>
+      <img src="./img_tema11-2/dominios.png">
+      <h3>Componentes</h3>
+      <p>Para la operación práctica del sistema DNS se utilizan tres componentes principales:</p>
+      <ul>
+        <li><b>Clientes fase 1</b></li>
+        <p>Un programa cliente DNS que se ejecuta en la computadora del usuario y que genera peticiones DNS de resolución de nombres a un servidor DNS.</p>
+        <li><b>Servidores DNS</b></li>
+        <p>Que contestan las peticiones de los clientes. Los servidores recursivos tienen la capacidad de reenviar la petición a otro servidor si no disponen de la dirección solicitada.</p>
+        <li><b>Zonas de autoridad</b></li>
+        <p>Es una parte del espacio de nombre de dominios sobre la que es responsable un servidor DNS, que puede tener autoridad sobre varias zonas.</p>
+      </ul>
+      <img src="./img_tema11-2/sistema-de-nombres-de-dominio-DNS.webp">
+      <h3>Las partes de un dominio</h3>
+      <p>Un nombre de dominio usualmente consiste en dos o más partes (técnicamente «etiquetas»), separadas por puntos cuando se las escribe en forma de texto. Por ejemplo, www.cisco.com</p>
+      <img src="./img_tema11-2/estructura-dominio-subdominio.webp">
+      <ul>
+        <li>A la etiqueta ubicada más a la derecha se le llama «dominio de nivel superior» (en inglés top level domain). Como «com» en www.cisco.com</li>
+        <li>Cada etiqueta a la izquierda especifica una subdivisión o «subdominio». Nótese que «subdominio» expresa dependencia relativa, no dependencia absoluta. En teoría, esta subdivisión puede tener hasta 127 niveles, y cada etiqueta puede contener hasta 63 caracteres, pero restringidos a que la longitud total del nombre del dominio no exceda los 255 caracteres, aunque en la práctica los dominios son casi siempre mucho más cortos.</li>
+        <li>Finalmente, la parte más a la izquierda del dominio suele expresar el nombre de la máquina (en inglés hostname). El resto del nombre de dominio simplemente especifica la manera de crear una ruta lógica a la información requerida. Por ejemplo, el dominio es.wikipedia.org tendría el nombre de la máquina «es», aunque en este caso no se refiere a una máquina física en particular.</li>
+      </ul>
+      <p>El DNS consiste en un conjunto jerárquico de servidores DNS. Cada dominio o subdominio tiene una o más «zonas de autoridad» que publican la información acerca del dominio y los nombres de servicios de cualquier dominio incluido. La jerarquía de las zonas de autoridad coincide con la jerarquía de los dominios. Al inicio de esa jerarquía se encuentra los servidores raíz: los servidores que responden cuando se busca resolver un dominio de primer y segundo nivel.</p>
+      <img src="./img_tema11-2/esquema-dns.png">
+      <h2>Registrar un dominio</h2>
+      <p>El registro de dominios es el proceso por el cual personas, empresas, organizaciones sin ánimo de lucro o educativas, organismos internacionales o gobiernos, solicitan el registro de un nombre de dominio a cambio de pagar una cierta cantidad de dinero y cumplir determinado procedimiento administrativo ante un registrador. Si es concedido, el solicitante contará con el control de dicho nombre y será responsable de su buen uso en la red Internet. Estos registros tienen un período de validez que puede ser renovado indefinidamente por el registrador. Si no es renovado, dicho registro queda liberado para que cualquier registrador inicie el proceso de registro. Los registros realizados por gobiernos u organismos internacionales, están limitados a este tipo de instituciones y en algunos países también las organizaciones sin ánimo de lucro y educativas.</p>
+      <h3>Procedimiento de registro</h3>
+      <ul>
+        <li>Elegir un dominio que esté disponible. Pagar para disponer del dominio durante un periodo de tiempo preestablecido.</li>
+        <li>Una vez arrendado, el ahora registrante del dominio debe configurarlo con la URL a la cual redirigir, IP del servidor al que encontrará mediante la DNS, servidor DNS usada por este.</li>
+        <li>El registrante del dominio debe esperar un tiempo para que el dominio sea reconocido en todos los servidores de Internet. Para los dominios .com y .net la demora es entre 4 y 8 horas, y para otros es generalmente entre 24 y 48 horas</li>
+        <li>El nuevo dominio funciona, y resuelve a la IP apropiada en el servidor DNS usado, pero no en el resto de servidores DNS del mundo. Poco a poco se va propagando el cambio al resto de servidores (propagación DNS). Como cada uno tiene distintos tiempos de actualización y parámetros de caché distintos, pasan varias horas hasta que todos los servidores DNS del mundo conocen cómo hacer la resolución del dominio.</li>
+        <li>La página ya es accesible mediante un nombre de dominio desde cualquier computadora.</li>
+      </ul>
+    </div>
+    <div class="item5">Footer</div>
+  </div>
+  </body>
 </html>
