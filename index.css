@@ -72,6 +72,7 @@ body{
     font-weight: bolder;
 }
 
+/*MAIN----------------------------------------------*/
 
 .item3 { 
     grid-area: main; 
@@ -99,12 +100,14 @@ body{
     margin:auto;
 }
 
-
+/*FOOTER--------------------------------------------*/
 
 .item5 { 
     grid-area: footer;
     background-color: #30807D;
 }
+
+/*TEXTOS-----------------------------------------*/
 
 h1{
     margin: 0px;
@@ -126,6 +129,8 @@ h3{
 }
       
 
+/*GRID CONTAINER--------------------------*/
+
 .grid-container {
         display: grid;
         width: 100%;
@@ -137,4 +142,4 @@ h3{
           'menu    menu   menu   main   main   main   main   main   main   main   main   main'
           'footer   footer footer footer footer footer footer footer footer footer footer footer';
         
-
+}
