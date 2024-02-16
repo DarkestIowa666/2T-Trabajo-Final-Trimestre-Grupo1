@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./index.css">
+    <title>Tema 10</title>
+    
+</head>
+      <body>
+
+      
+      <div class="grid-container">
+        <div class="item1"><p>SISTEMAS INFORMÁTICOS</p></div>
+
+        <div class="item2">
+          <div class="fijo">
+            <a href="./index.html"><p>Menú</p></a>
+            <a href="./tema_09.html"><p>Tema 9</p></a>
+            <a href="./tema_10.html"><p>Tema 10</p></a>
+            <a href="./tema_11.1.html"><p>Tema 11-1</p></a>
+            <a href="./tema_11.2.html"><p>Tema 11-2</p></a>
+            <a href="./tema_12.html"><p>Tema 12</p></a>
+          </div>
+        </div>
+
+
+
+        <div class="item3">
+            
+            <h1>Tema 10: Direcciones de red</h1>
+
+            <h2>MAC</h2>
+            <p>Es una dirección física vinculada a la tarjeta de red desde que esta se fabrica que actúa en la capa 2. 
+            Está formada por 48 bits de información y se representa en hexadecimal. Un ejemplo de dirección mac sería 
+            01:3A:1D:54:6B:32</p>
+            <h3>La MAC es usada para</h3>
+                <ul>
+                  <li>Identificar dispositivos y equipos de una red</li>
+                  <li>Administrar permisos de acceso a la red</li>
+                  <li>Controlar los tipos de dispositivos que pueden conectarse a la red</li>
+                </ul>
+
+            <h2>Dirección IP</h2>
+            <p>La dirección IP es un conjunto de números que identifica a la interfaz de red. A diferencia de la MAC puede ir cambiando 
+                La dirección IP actúa en la capa 3. Existen dos tipos de direcciones IP
+            </p>
+                <ol>
+                  <li><b>IP v4: Sus características son:</b>
+                    <ul>
+                        <li>Número de 32 bits</li>
+                        <li>Se organiza en 4 octetos</li>
+                        <li>Se representa en notación decimal</li>
+                    </ul>
+                  </li>
+                  <li><b>IP v6: Sus características son:</b>
+                    <ul>
+                        <li>Número de 128 bits</li>
+                        <li>Se organiza en 8 hextetos</li>
+                        <li>Se representa en notación hexadecimal</li>
+                        <li>Tiene más direcciones posibles, pero es más complejo de implementar</li>
+                    </ul>
+                  </li>
+                </ol>
+
+            <h2>La máscara de red y la composición de la IPv4</h2>
+                <p>La máscara de red es un conjunto de 32 bits. Estos se establecen en 1 y en 0 consecutivamente y en ese orden. 
+                    La cantidad de bits en 1 determinan qué parte de la IPv4 pertenecen a la red y la cantidad de bits en 0 determinan
+                    qué parte de la IPv4 pertenecen al host. 
+                </p>
+                <img src="Asociar-IPv4-con-máscara-de-subred.png">
+                <p>El número de host sería el número representado en la parte de host</p>
+                <p>La dirección de difusión sería poner esa parte en 255</p>
+                <p>La dirección de red sería poner esa parte en 0</p>
+                <p>NOTA: si la máscara de red no tiene los bits repartidos en múltiplos de 8, se deberán pasar
+                    las direcciones IPv4 y máscara de red a binario y comparar bit a bit haciendo las operaciones 
+                    binarias que correspondan según el caso. 
+                </p>
+                
+            <h2>Diferentes direcciones IPv4 y su uso</h2>
+                <p>Existen diferentes direcciones IPv4 las cuales debemos conocer</p>
+                <table class="tablasIPv4">
+                    <tr>
+                      <th>Dirección</th>
+                      <th>Uso función</th>
+                      <th>rangos</th>
+                    </tr>
+                    <tr>
+                      <td rowspan="3">Públicas</td>
+                      <td rowspan="3">Se utilizan para servidores web, correos electrónicos, sitios web </td>
+                      <td>Clase A: 0.0.0.0 - 127.255.255.255</td>
+                    </tr>
+                    <tr>
+                        <td>Clase B: 128.0.0.0 - 191.255.255.255</td>
+                    </tr>
+                    <tr>
+                        <td>Clase C: 192.0.0.0 - 223.255.255.255</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="3">Privadas</td>
+                        <td rowspan="3">Se utilizan para servidores web, correos electrónicos, sitios web</td>
+                        <td>Clase A: 10.0.0.0 - 10.255.255.255</td>
+                    </tr>
+                    <tr>
+                        <td>Clase B: 172.16.0.0 - 172.31.255.255</td>
+                    </tr>
+                    <tr>
+                        <td>Clase C: 192.168.0.0 - 192.168.255.255</td>
+                    </tr>
+                    <tr>
+                        <td>APIPA</td>
+                        <td>Se asignan automáticamente a dispositivos cuando no hay un servidor DHCP disponible en la red</td>
+                        <td>169.254.0.1 a 169.254.255.254</td>
+                    </tr>
+                    <tr>
+                        <td>LoopBack</td>
+                        <td>Se utiliza para referirse al propio dispositivo y realizar pruebas de red y para acceder a servicios locales</td>
+                        <td>127.0.0.1</td>
+                    </tr>
+                    <tr>
+                        <td>Dirección de broadcast</td>
+                        <td>se utiliza para enviar mensajes a todos los dispositivos de la red</td>
+                        <td>255.255.255.255</td>
+                    </tr>
+                    <tr>
+                        <td>Dirección de red "por defecto"</td>
+                        <td>se utiliza para indicar una red no especificada</td>
+                        <td>0.0.0.0</td>
+                    </tr>
+                    <tr>
+                        <td>Direcciones multicasts</td>
+                        <td>Se utilizan para enviar un paquete a un grupo de dispositivos específicos en una red</td>
+                        <td>224.0.0.0 a 239.255.255.255</td>
+                    </tr>
+                    <tr>
+                        <td>Clase E</td>
+                        <td>Reservadas para uso futuro</td>
+                        <td>240.0.0.0 a 255.255.255.254</td>
+                    </tr>
+                  </table>
+
+            <h2>¿Qué es necesario para que 2 equipos se conecten mediante la misma red?</h2>
+                  <p> Para que los equipos puedan conectarse deben usar el mismo protocolo, en este caso será
+                    el TCP/IP que es el más conocido. 
+                    Además, deben tener una adecuada configuración de red. Esto significa tener bien asignadas la dirección IP
+                    la máscara de subred y la puerta de enlace predeterminada, ya sea automáticamente o manualmente.
+                    Los equipos demás deben estar conectados a un router ya sea usando un medio guiado o no guiado.
+                    En caso de que todo esto se cumpla, podemos usar algunos comandos de red para el diagnóstico de la misma
+                    y arreglar posibles problemas que encontremos en el camino.
+                  </p>
+
+            <h2>Comandos de red</h2>
+              <p>Los comandos de red sirven para comprobar la configuración y conectividad de la red. De esta forma se pueden encontrar diferentes problemas y darle
+                una solución
+              </p>    
+              <h3>Lista de comandos: </h3>
+              <ul>
+                <li><b>IPCONFIG:</b> Muestra la configuración de red actual del equipo, como la dirección IP, la máscara de subred, la puerta de enlace predeterminada y los servidores DNS. </li>
+                <li><b>PING:</b>  Envía paquetes de prueba a un dispositivo específico para verificar si hay conectividad y medir el tiempo de respuesta. </li>
+                <li><b>NSLOOKUP (Calidad de Servicio):</b> Permite realizar consultas a un servidor DNS para obtener información sobre un nombre de dominio o una dirección IP. </li>
+                <li><b>NETSTAT:</b> Muestra información sobre las conexiones de red activas, tanto entrantes como salientes. Se puede utilizar para identificar qué aplicaciones están utilizando la red y para diagnosticar problemas de conexión.</li>
+                <li><b>TRACE:</b>  Muestra la ruta que toman los paquetes de red para llegar a un destino específico. </li>
+                <li><b>ROUTE:</b>Muestra la tabla de enrutamiento del equipo, que contiene información sobre cómo llegar a diferentes redes. </li>
+              </ul>
+              <img src="./img_tema12/3_switch_gestionable.jpg" alt="switch_gestionable">
+
+        </div>  
+        <div class="item5">Footer</div>
+      </div>
+      
+      </body>
+</html>
