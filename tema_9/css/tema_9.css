@@ -123,14 +123,14 @@ h6 {
 /*Las clases row-4, row-5, row-6, row-7, row-8, row-9, row-10, row-11 se encuentran en el segundo div de article, mantengo columnas con este css.  */
 .row-4 {
   display: grid;
-  grid-template-columns: 20% 20% 20%;
+  grid-template-columns: 30% 30% 30%;
   justify-content: center;
   text-align: center;
   font-size: 20px;
 }
 .row-5 {
   display: grid;
-  grid-template-columns: 20% 20%;
+  grid-template-columns: 30% 30%;
   justify-content: center;
   text-align: center;
   font-size: 20px;
