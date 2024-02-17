@@ -119,9 +119,40 @@ transmisión, */
 
 /*FOOTER----------------------------------------------------*/
 
-.item5 {
+.item5 { 
   grid-area: footer;
-  background-color: #003331;
+  background-color: #30807D;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.item5>div{
+  width: 33%;
+}
+
+.logo>a>img{
+  max-width: 100%;
+  width: 80%;
+  padding: 5%;
+}
+
+.texto{
+  text-align: center;
+}
+
+.texto>p{
+  margin: 0px;
+  padding-top: 5%;
+}
+
+.redes>a>img{
+  width: 17%;
+  max-width: 20%;
+  float: right;
+  padding-top: 5%;
+  padding-right: 5%;
 }
 
 
