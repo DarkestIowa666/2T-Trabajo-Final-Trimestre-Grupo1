@@ -10,7 +10,7 @@ de marcas.
 ### <span style="color:red">Participantes: </span>
 - Rafael Ángel Alvariño Jiménez
 - Jesús Gómez Lobillo
-- José Antonio
+- José Antonio García Castañeda
 - Alexa Brea Skelton
 - Pablo Chamorro Gonzalez-Ripoll
 
@@ -29,7 +29,6 @@ de marcas.
 | Coordinacion   | Jesús        |
 | Informe y .md  | Rafa         |
 
----
 
 
 
